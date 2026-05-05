@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feadback</title>
+    <link rel="stylesheet" href="CSS.css">
+    <script src="JavaScript.js" defer></script>
+    <link rel="icon" href="project.png" type="Images/png">
+
+</head>
+<body>
+    <header>
+        <h1>Feadback</h1>
+        <div button_layout>      
+            <a href="home.html" ><button class="button" role="button">Home</button></a>
+            <a href="info.html" ><button class="button" role="button">Information</button></a>
+            <a href="img.html" ><button class="button" role="button">Images</button></a>
+            <a href="fillout.html" ><button class="button" role="button">Fill Out</button></a>
+            <a href="feadback.html" ><button class="button" role="button">Feadback</button></a>
+            <a href="facts.html" ><button class="button" role="button">Fun Fact</button></a>
+    </header>
+
+    <main>
+        <!-- modal popup -->
+        <div id="modal" class="overlay">
+            <div class="up-box">
+                <h2>Welcome!</h2>
+                <p>Would you like to aplly for a interning job at for sparcz bisneses?</p>
+                
+                <button class="btn accept" onclick="hideMe()">Accept</button>
+                <button class="btn decline" onclick="hideMe()">Decline</button>
+            </div>
+        </div>
+
+        <div class="back_layout">
+            <div class="text">
+                <label for="answer">How was our website? Was it helpful?</label>
+                <textarea id="answer" name="answer" placeholder="Type your answer here..."></textarea>
+                <br>
+                <button type="submit">Submit</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Made by Sadie Johnson</p>
+    </footer>
+
+    
+</body>
+</html>

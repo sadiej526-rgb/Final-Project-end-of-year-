@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="CSS.css">
+    <script src="JavaScript.js" defer></script>
+    <link rel="icon" href="project.png" type="Images/png">
+    
+</head>
+<body class="home">
+    <div id="full-site-content" style="display: none;">
+        <header>
+            <h1>Home</h1>
+            <div class="button_layout">
+                <a href="info.html"><button class="button">Information</button></a>
+                <a href="img.html"><button class="button">Images</button></a>
+                <a href="fillout.html"><button class="button">Fill Out</button></a>
+                <a href="feadback.html"><button class="button">Feedback</button></a>
+                <a href="facts.html"><button class="button">Fun Fact</button></a>
+            </div>
+        </header>
+
+        <main>
+            <!-- video -->
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/hC9gmvSPKEU" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <br>
+            <table class="beginner-table">
+                <thead>
+                    <tr>
+                        <th>Topic</th>
+                        <th>Key Concept</th>
+                        <th>Difficulty</th>
+                        <th>Est. Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="topic-html">HTML5</td>
+                        <td>Semantic Tags</td>
+                        <td><span class="diff easy">Easy</span></td>
+                        <td>1 Week</td>
+                    </tr>
+                    <tr>
+                        <td class="topic-css">CSS3</td>
+                        <td>Flexbox & Grid</td>
+                        <td><span class="diff medium">Medium</span></td>
+                        <td>3 Weeks</td>
+                    </tr>
+                    <tr>
+                        <td class="topic-js">JavaScript</td>
+                        <td>DOM Manipulation</td>
+                        <td><span class="diff hard">Hard</span></td>
+                        <td>Ongoing</td>
+                    </tr>
+                    <tr>
+                        <td>Git/GitHub</td>
+                        <td>Version Control</td>
+                        <td><span class="diff medium">Medium</span></td>
+                        <td>2 Weeks</td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+        <!-- The Checkbox -->
+    <div id="initial-auth" class="capcha">
+        <p>CAPTCHA stands for Completely Automated Public Turing test to tell Computers and Humans Apart. The name is inspired by the Turing Test, which is a test designed to determine whether a computer can imitate human behavior well enough to fool another human into thinking it is a person.</p>
+        <p>A CAPTCHA works in a similar way, but with the opposite goal. Instead of testing whether a computer can act like a human, it tests whether a user interacting with a website is actually a human rather than a computer program.</p>
+
+        <div id="initial-auth" class="captcha-container">
+            <div id="captchaBox">
+                <input type="checkbox" id="robotCheck" onclick="runCaptcha()">
+                <label for="robotCheck">I'm not a robot</label>
+            </div>
+        </div>
+    </div>
+
+    <div id="Overlay" class="modal-overlay" style="display:none;">
+        <div class="modal-content">
+            <p id="math"></p>
+            <input type="number" id="answer" placeholder="Your answer">
+            <button id="check">Submit</button>
+        </div>
+    </div>
+    <footer>
+        <p>Made by Sadie Johnson</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "web_facts": [
+    {
+      "type": "History",
+      "text": "The first website ever created is still live at info.cern.ch and was launched in 1991."
+    },
+    {
+      "type": "Speed",
+      "text": "47% of users expect a webpage to load in 2 seconds or less, and many will leave if it takes longer."
+    },
+    {
+      "type": "Design",
+      "text": "The first banner ad in 1994 had a 44% click-through rate; today, the average is less than 0.1%."
+    },
+    {
+      "type": "Coding",
+      "text": "JavaScript was written in just 10 days by Brendan Eich in May 1995."
+    },
+    {
+      "type": "Future",
+      "text": "By 2026, it is predicted that AI will generate 90% of all computer code globally."
+    },
+    {
+      "type": "Hardware",
+      "text": "The first webcam was created at Cambridge to check if a coffee pot was empty without walking to it."
+    },
+    {
+      "type": "Usage",
+      "text": "Over 60% of all web traffic now comes from mobile devices rather than desktop computers."
+    },
+    {
+      "type": "Stats",
+      "text": "There are over 1.2 billion websites, but roughly 82% of them are currently inactive."
+    },
+    {
+      "type": "UX Design",
+      "text": "Users take only 0.05 seconds to form an opinion about your website's design."
+    },
+    {
+      "type": "Internet",
+      "text": "The '404' error code is named after the room at CERN where the first web servers were located."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>fillout</title>
+    <link rel="stylesheet" href="CSS.css">
+    <script src="JavaScript.js" defer></script>
+    <link rel="icon" href="project.png" type="Images/png">
+
+</head>
+<body>
+    <header>
+        <h1>Images:</h1>
+        <div button_layout>      
+            <a href="home.html" ><button class="button" role="button">Home</button></a>
+            <a href="info.html" ><button class="button" role="button">Information</button></a>
+            <a href="img.html" ><button class="button" role="button">Images</button></a>
+            <a href="fillout.html" ><button class="button" role="button">Fill Out</button></a>
+            <a href="feadback.html" ><button class="button" role="button">Feadback</button></a>
+            <a href="facts.html" ><button class="button" role="button">Fun Fact</button></a>
+    </header>
+
+    <main>
+        <div class="gallery">
+            <img onclick="openLightbox(0)" src="200.webp" alt="computer">
+            <img onclick="openLightbox(1)" src="charg.png" alt="computer">
+            <img onclick="openLightbox(2)" src="clean-code.jpg" alt="computer">
+            <img onclick="openLightbox(3)" src="download (1).jpg" alt="computer">
+            <img onclick="openLightbox(4)" src="download.jpg" alt="computer">
+            <img onclick="openLightbox(5)" src="download.png" alt="computer">
+            <img onclick="openLightbox(6)" src="e-lock.png" alt="computer">
+            <img onclick="openLightbox(7)" src="giphy.webp" alt="computer">
+            <img onclick="openLightbox(8)" src="java.png" alt="computer">
+            <img onclick="openLightbox(9)" src="keyboard1.jpg" alt="computer">
+            <img onclick="openLightbox(10)" src="png.webp" alt="computer">
+            <img onclick="openLightbox(11)" src="SVG.webp" alt="computer">
+        </div>
+        <div id="lightbox-overlay" onclick="closeLightbox(event)">
+            <span class="close-btn">&times;</span>
+            <button class="prev" onclick="event.stopPropagation(); changeImage(-1)">❮</button>
+            <img id="lightbox-img" src="" onclick="event.stopPropagation()">
+            <button class="next" onclick="event.stopPropagation(); changeImage(1)">❯</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Made by Sadie Johnson</p>
+    </footer>
+
+    
+</body>
+</html>
